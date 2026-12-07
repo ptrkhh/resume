@@ -9,3 +9,7 @@ backgroundColor = "#15181c"
 secondaryBackgroundColor = "#1f252b"
 textColor = "#dfe4e8"
 font = "sans serif"
+
+[client]
+# keeps the rclone privacy/terms pages out of the resume sidebar; they are reached by URL only
+showSidebarNavigation = false
